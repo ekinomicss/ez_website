@@ -5,9 +5,23 @@ export type WorkBlock = {
     links: { label: string; href: string }[]
     highlights: string[]
     previewImage: string
+    badge?: string
 }
 
 export const workBlocks: WorkBlock[] = [
+    {
+        date: 'Mar 13, 2026',
+        badge: 'NeurIPS 2026',
+        title: "Measuring AI Agents' Progress on Multi-Step Cyber Attack Scenarios",
+        venue: 'arXiv (cs.AI)',
+        links: [{ label: 'Paper', href: 'https://arxiv.org/html/2603.11214v2' }],
+        highlights: [
+            'Evaluates autonomous cyber capability on two multi-step ranges.',
+            'Finds log-linear gains from inference-time compute scaling up to 100M tokens.',
+            'Shows measurable model generation-over-generation performance improvements.',
+        ],
+        previewImage: '/work-previews/cyber-ranges-2026.png',
+    },
     {
         date: 'Jul 21, 2026',
         title: 'Cheating behaviour in frontier model evaluations',
@@ -58,18 +72,6 @@ export const workBlocks: WorkBlock[] = [
             'Discusses evaluation limits, inference-time scaling, and plans for harder cyber ranges.',
         ],
         previewImage: '/work-previews/mythos_work_preview.png',
-    },
-    {
-        date: 'Mar 13, 2026',
-        title: "Measuring AI Agents' Progress on Multi-Step Cyber Attack Scenarios",
-        venue: 'arXiv (cs.AI)',
-        links: [{ label: 'Paper', href: 'https://arxiv.org/html/2603.11214v2' }],
-        highlights: [
-            'Evaluates autonomous cyber capability on two multi-step ranges.',
-            'Finds log-linear gains from inference-time compute scaling up to 100M tokens.',
-            'Shows measurable model generation-over-generation performance improvements.',
-        ],
-        previewImage: '/work-previews/cyber-ranges-2026.png',
     },
     {
         date: 'Feb 25, 2026',

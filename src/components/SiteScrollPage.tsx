@@ -264,7 +264,14 @@ export default function SiteScrollPage() {
                                 <div className="grid gap-5 md:grid-cols-[1fr_320px] md:items-start">
                                     <div>
                                         <div className="flex flex-wrap items-center justify-between gap-2">
-                                            <p className="text-xs uppercase tracking-[0.14em] text-blue-200">{item.date}</p>
+                                            <div className="flex flex-wrap items-center gap-2">
+                                                <p className="text-xs uppercase tracking-[0.14em] text-blue-200">{item.date}</p>
+                                                {item.badge && (
+                                                    <span className="border border-amber-400/70 bg-amber-950/40 px-2 py-0.5 text-[0.65rem] font-semibold uppercase tracking-[0.14em] text-amber-200">
+                                                        {item.badge}
+                                                    </span>
+                                                )}
+                                            </div>
                                             <p className="text-xs uppercase tracking-[0.12em] text-gray-400">{item.venue}</p>
                                         </div>
                                         <h2 className="mt-2 text-xl font-semibold text-gray-100">{item.title}</h2>
